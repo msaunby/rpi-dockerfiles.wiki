@@ -1,0 +1,7 @@
+# RPi Dockerfiles
+
+## Resources
+
+* [Install Docker Engine on Raspbian](https://docs.docker.com/engine/install/raspbian/)
+
+* [Install the OpenVINO™ Toolkit for Raspbian OS from a Docker Image ]( https://www.intel.co.uk/content/www/uk/en/support/articles/000055220/boards-and-kits.html)
