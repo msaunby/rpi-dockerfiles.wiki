@@ -9,3 +9,5 @@
 * [Install the OpenVINO™ Toolkit for Raspbian OS from a Docker Image ]( https://www.intel.co.uk/content/www/uk/en/support/articles/000055220/boards-and-kits.html)
 
 * [Docker image save](https://docs.docker.com/engine/reference/commandline/image_save/)
+
+* [Raspberry Pi Cluster Emulation With Docker Compose](https://gcore.com/learning/raspberry-pi-cluster-emulation-with-docker-compose/)
